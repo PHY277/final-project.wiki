@@ -4,7 +4,17 @@ The instructions are these.
 
 # Getting Started with GitHub
 
-Markdown language that is used to format the text in Wiki-pages and other documents of GitHub. A good basic guide for using Markdown is available here: [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). For a more complete of guides and documentation on Wikis go to the page [Documenting your project with wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis).
+For this project we will take a learn-by-doing approach. The instructor will provide you with a template for a GitHub repository and a minimal set of instructions to get started with it. You will then have to figure out on your own how to convert those into the repository for Experiment 3 of PHY277. You can ask lots of questions to the instructor, follow online guides and resources, and attempt to break the template repository you are provided with. Fear not, as we have back-ups.
+
+**Git** and **GitHub**: 20 minutes of your life watching YouTube will provide you with enough information so you're not completely lost with all the jargon and different sections of GitHub (even less time if you speed up the videos). The following are two videos with good tutorials for absolute beginners. They are not just about GitHub, but they explain Git: the version-control tool for which GitHub is a _cloud-based_ application. Watch either one of them.
+
+* [GitHub Basics Made Easy](https://www.youtube.com/watch?v=Oaj3RBIoGFc)
+
+* [Git, GitHub, & GitHub Desktop for beginners](https://www.youtube.com/watch?v=8Dd7KRpKeaE)
+
+A large number of guides and documentation for Git and GitHub is available from the GitHub webpage: [Get started with GitHub documentation ](https://docs.github.com/en/get-started)
+
+Markdown language is used to format the text in Wiki-pages and other documents of GitHub. A good basic guide for using Markdown is available here: [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). For a more complete of guides and documentation on Wikis go to the page [Documenting your project with wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis).
 
 
 # Final Project Repository
