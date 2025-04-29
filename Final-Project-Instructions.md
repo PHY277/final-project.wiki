@@ -29,9 +29,15 @@ This is a list of the contents that must be included in the repository for your 
 
 ## Final Project Wiki
 
-Introduction describing the goals of the experiment
+**Introduction** section describing the goals of the experiment
 
-Methods section describing the experimental setup and the techniques used in the measurement. 
+**Methods** section describing the experimental setup and the techniques used in the measurement. 
+
+**Results** section displaying the results (and their uncertainty) you obtained from your measurements. When appropriate, organize the results in tables and graphs.
+
+The data collection and data analysis could go either in Methods or in Results, wherever you think they each one fits best.
+
+**Conclusion** section with a few sentences discussing the level of success of your experiment, and any connection to your original goals.
 
 
 The text of the
