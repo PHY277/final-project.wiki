@@ -31,13 +31,14 @@ This is a list of the contents that must be included in the repository for your 
 
 **Introduction** section describing the goals of the experiment
 
-**Methods** section describing the experimental setup and the techniques used in the measurement. 
+**Methods** section describing the experimental setup and the techniques used in the measurement. Be detailed: describe the specific components and settings you used for your measurement, so the section can be used to replicate your data collection procedure.
 
 **Results** section displaying the results (and their uncertainty) you obtained from your measurements. When appropriate, organize the results in tables and graphs.
 
-The data collection and data analysis could go either in Methods or in Results, wherever you think they each one fits best.
+The **original data** collection in your measurements and the **data analysis** has tobe documented in either the Methods or in Results section, wherever you think each one fits best. Upload the files with data and the Python (or other) scripts in the corresponding folders. For the data analysis explain any necessary step on how to run it; for example, if there are values for any parameter in the data analysis script that have to be adjusted for each input file.
 
 **Conclusion** section with a few sentences discussing the level of success of your experiment, and any connection to your original goals.
 
+*Images* and *graphs*: include relevant diagrams for experimental setup and methods, and visualize the data and results with graphs and histograms.
 
-The text of the
+Make use of *external resources*. A nice feature of a wiki is that you can add *links* to other various sources of information: technical manuals, textbooks, websites or databases, to name a few. You need to have one or two sentences to explain what is behind the link and why it is relevant to cite it, but use the feature to outsource the description of your experiment to resources you might have used for it. You can also add documents in different folders of your repository, and link to those in the wiki.
