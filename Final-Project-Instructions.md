@@ -43,5 +43,6 @@ The **original data** collected in your measurements and the **data analysis** p
 
 Make use of **external resources**. A nice feature of a wiki is that you can add *links* to other various sources of information: technical manuals, textbooks, websites or databases, to name a few. You need to have one or two sentences to explain what is behind the link and why it is relevant to cite it, but use the feature to outsource the description of your experiment to resources you might have used for it. You can also add documents in different folders of your repository, and link to those in the wiki.
 
+As a parting gift, here is an image added from one of the folders in the PHY277/final-project repository:
 
 ![A graph added from the Results folder of this repository.](https://github.com/PHY277/final-project/blob/main/Results/graph.png)
